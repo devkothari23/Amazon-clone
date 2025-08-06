@@ -1,0 +1,292 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background-color: #e3e6e6;
+}
+
+
+.navbar {
+    height: 60px;
+    background-color: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+
+.nav-logo {
+    height: 50px;
+    width: 100px;
+}
+
+.logo {
+    background-image: url("amazon-logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 50px;
+    width: 100%;
+}
+
+
+.border {
+    border: 1.5px solid transparent;
+    padding: 5px 10px;
+}
+
+.border:hover {
+    border: 1.5px solid white;
+    cursor: pointer;
+}
+
+
+.nav-address {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.add-first {
+    color: #cccccc;
+    font-size: 0.75rem;
+    margin-left: 1rem;
+}
+
+.add-second {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-left: 0.3rem;
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+
+
+.nav-search {
+    display: flex;
+    flex: 1; 
+    width: 600px;
+    height: 40px;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 2px solid transparent;
+}
+
+.nav-search:focus-within { 
+    border: 2px solid #febd68;
+}
+
+.nav-search select {
+    padding: 8px;
+    border: none;
+    background-color: #f3f3f3;
+    font-size: 0.9rem;
+    border-radius: 4px 0 0 4px; 
+    cursor: pointer;
+}
+
+.nav-search input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    font-size: 1rem;
+}
+
+.search-icon {
+    background-color: #febd68;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    font-size: 1.2rem;
+    color: black;
+    border-radius: 0 4px 4px 0; 
+}
+
+
+.nav-signin,
+.nav-return {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nav-signin span,
+.nav-return span {
+    font-size: 0.75rem;
+}
+
+.nav-second {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+
+.nav-cart {
+    display: flex;
+    align-items: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.nav-cart i {
+    font-size: 1.4rem;
+    margin-right: 5px;
+}
+
+
+.panel {
+    height: 40px;
+    background-color: #232f3e;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    color: white;
+    gap: 15px;
+    font-size: 0.9rem;
+    /* Styles for handling horizontal scrolling */
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none; /* Firefox */
+}
+
+.panel::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+}
+
+.panel p {
+    margin: 0;
+    padding-right: 15px;
+    cursor: pointer;
+}
+
+.panel p:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url("hero-image4.png");
+    background-size: cover;
+    background-position: center;
+    height: 600px; /* Reduced height for a more typical hero section */
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+/* Shop Section - Product Grid */
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 20px; /* Provides space between the boxes */
+    background-color: #e3e6e6;
+}
+
+.shop-section .box {
+    width: 23%; /* Adjusts to fit 4 boxes per row with some spacing */
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Product box content styling */
+.shop-section .box h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.shop-section .box img {
+    width: 100%;
+    height: 200px; /* Consistent height for all images */
+    object-fit: contain; /* Prevents image distortion */
+    margin-bottom: 15px;
+}
+
+.shop-section .box p {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #b12704;
+    margin-bottom: 15px;
+}
+
+.shop-section .box button {
+    background-color: #ff9900;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+.shop-section .box button:hover {
+    background-color: #e68a00;
+}
+
+/* Footer */
+.footer {
+    background-color: #232f3e;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.footer-links h4 {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 5px;
+    font-size: 0.85rem;
+    color: #ddd;
+    cursor: pointer;
+}
+
+.footer-links li:hover {
+    text-decoration: underline;
+}
+
+.footer p {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+/* Add an additional style for the 'All' option in the search dropdown to look better. */
+.search option {
+    background-color: white;
+    color: black;
+}
+
+/* Make sure the amazon-logo.png and hero-image4.png files are in the same directory as your CSS. */
